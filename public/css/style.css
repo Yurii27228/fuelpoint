@@ -1,0 +1,365 @@
+
+/* Основні налаштування */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #252525;
+    background: #f7f8fa;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+/* Шапка сайту */
+.header {
+    background: #17191d;
+    color: white;
+    padding: 18px 0;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: #ef3838;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #e5e5e5;
+    font-size: 15px;
+    transition: color 0.2s;
+}
+
+nav a:hover {
+    color: #ff4545;
+}
+
+/* Головний банер */
+.hero {
+    background: linear-gradient(110deg, #17191d 0%, #30343b 65%, #a62222 100%);
+    color: white;
+    padding: 115px 0;
+}
+
+.hero-content {
+    max-width: 1150px;
+}
+
+.eyebrow {
+    color: #ff6666;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    line-height: 1.15;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: #ff5151;
+}
+
+.hero-content > p:not(.eyebrow) {
+    max-width: 580px;
+    color: #dedede;
+    font-size: 18px;
+    margin-bottom: 32px;
+}
+
+/* Кнопки */
+.btn {
+    display: inline-block;
+    border: none;
+    border-radius: 6px;
+    background: #e83232;
+    color: white;
+    padding: 13px 25px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.btn:hover {
+    background: #c92323;
+    transform: translateY(-2px);
+}
+
+.btn-light {
+    background: white;
+    color: #c92323;
+}
+
+.btn-light:hover {
+    background: #eeeeee;
+}
+
+/* Секції */
+.section {
+    padding: 75px 0;
+}
+
+.section h2 {
+    font-size: 32px;
+    margin-bottom: 35px;
+    text-align: center;
+}
+
+.page-heading {
+    background: #25282e;
+    color: white;
+    padding: 65px 0;
+    text-align: center;
+}
+
+.page-heading h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.page-heading p {
+    color: #d5d5d5;
+    font-size: 17px;
+}
+
+/* Картки */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+    border: 1px solid #eeeeee;
+}
+
+.card-icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #666;
+}
+
+.fuel-card {
+    border-top: 4px solid #e83232;
+}
+
+.price {
+    color: #e83232;
+    font-size: 30px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.price small {
+    color: #777;
+    font-size: 14px;
+    font-weight: normal;
+}
+
+.note {
+    margin-top: 25px;
+    color: #777;
+    font-size: 13px;
+}
+
+/* Рекламний блок */
+.promo {
+    background: #e83232;
+    color: white;
+    text-align: center;
+    padding: 65px 0;
+}
+
+.promo h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.promo p {
+    margin-bottom: 25px;
+}
+
+/* Контакти */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 30px;
+}
+
+.contact-grid .card h2 {
+    text-align: left;
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.contact-grid .card p {
+    margin-bottom: 15px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #e83232;
+}
+
+textarea {
+    resize: vertical;
+}
+
+form .btn {
+    margin-top: 15px;
+    align-self: flex-start;
+}
+
+.error {
+    color: #d52222;
+    font-size: 13px;
+}
+
+.success {
+    background: #e1f5e7;
+    color: #20743a;
+    padding: 12px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+/* Підвал */
+.footer {
+    background: #17191d;
+    color: #aaa;
+    text-align: center;
+    padding: 25px 0;
+    font-size: 14px;
+}
+
+/* Адаптація для планшетів */
+@media (max-width: 850px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        gap: 15px;
+    }
+}
+
+/* Адаптація для телефонів */
+@media (max-width: 600px) {
+    .nav {
+        flex-direction: column;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 20px;
+    }
+
+    .hero {
+        padding: 75px 0;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-content > p:not(.eyebrow) {
+        font-size: 16px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 50px 0;
+    }
+
+    .section h2,
+    .promo h2 {
+        font-size: 26px;
+    }
+
+    .page-heading h1 {
+        font-size: 32px;
+    }
+
+    .card {
+        padding: 23px;
+    }
+}
